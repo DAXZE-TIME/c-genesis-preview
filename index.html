@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23205426'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-size='18' font-family='monospace' fill='%23ffdd83'%3EC%3C/text%3E%3C/svg%3E" />
+    <title>C Genesis · 代码创世</title>
+    <script type="module" crossorigin src="./assets/index-DZ_an_6q.js"></script>
+  <script>
+if (!window.crossOriginIsolated && 'serviceWorker' in navigator && window.isSecureContext) {
+  navigator.serviceWorker.register('./coi-serviceworker.js').then(function (reg) {
+    if (reg.active && !navigator.serviceWorker.controller && !sessionStorage.getItem('cg-coi-reload')) {
+      sessionStorage.setItem('cg-coi-reload', '1');
+      location.reload();
+    } else if (!navigator.serviceWorker.controller) {
+      navigator.serviceWorker.addEventListener('controllerchange', function () {
+        if (!sessionStorage.getItem('cg-coi-reload')) {
+          sessionStorage.setItem('cg-coi-reload', '1');
+          location.reload();
+        }
+      });
+    }
+  }).catch(function () {});
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
